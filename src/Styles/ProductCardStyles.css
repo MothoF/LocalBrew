@@ -1,0 +1,29 @@
+:root{
+    --primaryColor: #362C36;
+    --secondaryColor:#EFE3C8;
+    --font:'Rosarivo Regular';
+}
+
+@media(max-width:412px){
+    .productCard{
+        margin: auto;
+        width: 40vw;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-color: burlywood;
+        height: 25vh;
+        overflow: hidden;
+        position: relative;
+        border-radius: 2vw;
+        & p{
+            text-align: center;
+            margin: auto;
+            width: 35vw;
+            color: var(--secondaryColor);
+            Position: absolute;
+            top: 20vh;
+        }
+    }
+}

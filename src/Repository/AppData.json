@@ -1,34 +1,42 @@
 [
     {
+        "id":1,
         "class":"Cappuccino",
         "name":"Cinnamon & Cocoa",
         "price":"R99",
         "options":["Oat Milk","Soy Milk","Almond Milk"],
-        "description":"",
-        "rating":"4.5"
+        "description":"A cup of cinnamon & cocoa cappuccino",
+        "rating":"4.5",
+        "link":"src/assets/_Images/Cinnamon and Cocoa.png"
     },
     {
+        "id":2,
         "class":"Cappuccino",
         "name":"Drizzled with Caramel",
         "price":"R199",
         "options":["Oat Milk","Soy Milk","Almond Milk"],
-        "description":"",
-        "rating":"4.5"
+        "description":"A cup of cappuccino drizzled with caramel",
+        "rating":"4.5",
+        "link":"src/assets/_Images/Drizzled with Caramel.png"
     },
     {
+        "id":3,
         "class":"Cappuccino",
         "name":"Bursting Blueberry",
         "price":"R249",
         "options":["Oat Milk","Soy Milk","Almond Milk"],
-        "description":"",
-        "rating":"4.5"
+        "description":"A cup of bursting blueberry cappuccino",
+        "rating":"4.5",
+        "link":"src/assets/_Images/Bursting Blueberry.png"
     },
     {
+        "id":4,
         "class":"Cappuccino",
         "name":"",
         "price":"R24",
         "options":["Oat Milk","Soy Milk","Almond Milk"],
-        "description":"",
-        "rating":"4.5"
+        "description":"A regular cup of cappuccino",
+        "rating":"4.5",
+        "link":"src/assets/_Images/Cappuccino.png"
     }
 ]

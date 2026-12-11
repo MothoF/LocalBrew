@@ -1,0 +1,20 @@
+:root{
+    --primaryColor: #362C36;
+    --secondaryColor:#EFE3C8;
+    --font:'Rosarivo Regular';
+}
+
+@media(max-width:412px){
+    .productsDisplay{
+        margin-top: 5vh;
+        margin-left: auto;
+        margin-right: auto;
+        width: 90vw;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        align-items: center;
+        overflow: hidden;
+        gap: 3vw;
+    }
+}

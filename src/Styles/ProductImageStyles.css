@@ -1,0 +1,17 @@
+:root{
+    --primaryColor: #362C36;
+    --secondaryColor:#EFE3C8;
+    --font:'Rosarivo Regular';
+}
+
+@media(max-width:412px){
+    img.product{
+        border-radius: 1vw;
+        margin: auto;
+        width: 30vw;
+        height: 15vh;
+        position: absolute;
+        top: 2.5vh;
+        left: 5vw;
+    }
+}
