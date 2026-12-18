@@ -6,7 +6,7 @@
 
 @media(max-width:412px){
     body{
-        background-color: var(--primaryColor);
+        background-color: #1B161B;
         margin: auto;
         width: 90vw;
         overflow: hidden;

@@ -15,6 +15,7 @@ export default function ProductCard(props){
         <div className='productCard'>
             <ProductImage key={props.product.id} imageLink={props.product.link} imageDescription={props.product.description} />
             <p>{productDetails(props)}</p>
+            <p>R {props.price} <span className='AddToCartBtn'>+</span></p>
         </div>
     );
 }

@@ -12,7 +12,7 @@
         flex-direction: column;
         justify-content: center;
         align-items: center;
-        background-color: burlywood;
+        background-color: var(--primaryColor);
         height: 25vh;
         overflow: hidden;
         position: relative;
